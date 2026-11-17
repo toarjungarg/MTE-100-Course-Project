@@ -1,0 +1,21 @@
+
+bool detectWaste() {
+    if (Distance4.objectDistance(mm) < 60) {
+        return true;
+    }
+    return false;
+}
+
+void pushWaste() {
+    PistonMotor.setVelocity(25, percent);
+
+    // Push garbage into the bin
+    PistonMotor.spinFor(forward, 90, degrees);
+
+    wait(300, msec);
+
+    // Retract the piston
+    PistonMotor.spinFor(reverse, 90, degrees);
+}
+
+
