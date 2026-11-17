@@ -18,10 +18,10 @@ void turnOn() {
         TouchLED9.on(green);
 }
 
-void resetBin(double &pistonPosition,int &t, int &c, int &r) {
+void resetBin(double &pistonMotor.position(degrees),int &t, int &c, int &r) {
     // Remove this as you are already recieving the value: double pistonPosition = //What every the variable I recieve is for it is
     double defaultPosition = 0.0;
-    while(pistonPosition > defaultPosition) {
+    while(pistonMotor.position(degrees) > defaultPosition) {
         pistonMotor.spin(reverse);
     }
     pistonMotor.stop(brake);
@@ -35,5 +35,5 @@ void resetBin(double &pistonPosition,int &t, int &c, int &r) {
         r++;
     }
     // On the screen display, the counter display should be a variable so that when it is updated here, then it will update on the screen.
-}
-Detect when garbage is thrown into a bin and display a counter on the screen 
+
+} 
