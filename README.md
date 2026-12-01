@@ -35,6 +35,15 @@ A distance sensor checks how full each bin is. At 75% full the robot gives a war
 | | Motor encoders |
 | | VEX controller |
 
+## Demo day
+
+Clips from our final demo:
+
+- [Sorting a piece of garbage](clips/sorting.mp4): the tag gets read, the disk spins to the garbage bin and the piston pushes it in
+- [Full bin warning](clips/bin-full.mp4): the garbage bin is full, so the robot won't send anything to it
+- [Waste counter](clips/counter.mp4): the count for each bin at the end of the demo
+- [Early lift test](clips/lift-test.mp4): testing the rack and pinion lift by hand while we were building it
+
 ## Design changes
 
 We started from a spinning disk concept in our proposal and changed it as we built:
